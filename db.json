@@ -1,0 +1,40 @@
+{
+    "cursos": [
+        {
+            "id": 1,
+            "nome": "Desenvolvimento de Sistemas",
+            "disciplinas": ["WEB III", "PAM II","BD"],
+            "Carga-horaria": 1200
+        },
+        {
+            "id": 2,
+            "nome": "Administração",
+            "disciplinas": ["Planejamento Empresarial", "Legislação Empresarial", "Ações Estratégicas de Marketing", " Cálculos Financeiros e Estatísticos", "Ética e Cidadania Organizacional", "Aplicativos Informatizados", " Economia e Mercado","Planejamento e Organização de Rotinas de Departamento Pessoal", "Planejamento e Organização de Rotinas Administrativas "],
+            "Carga-horaria": 1200
+        },
+        {
+            "id": 3,
+            "nome": "Eletrotécnica",
+            "disciplinas": ["Eletricidade Básica","Análise de Circuitos Elétricos","Desenho e Simulação Elétrica","Materiais e Montagens Elétricas","Máquinas Elétricas","Geração de Energia","Projetos de Tecnologia de Informação e Comunicação","Segurança do Trabalho e Meio Ambiente" ],
+            "Carga-horaria": 1200
+        },
+        {
+            "id": 4,
+            "nome": "Mecânica",
+            "disciplinas": ["Desenho Técnico Mecânico","Processos de Fabricação I","Metrologia","Tecnologia Mecânica","Estudos de Matemática e Física Aplicados à Mecânica","Elementos de Máquina"," Automação Industrial I","Projetos de Tecnologia de Informação e Comunicação"," Segurança do Trabalho e Meio Ambiente"],
+            "Carga-horaria": 1200
+        },
+        {
+            "id": 5,
+            "nome": "Mecatrônica",
+            "disciplinas": [" Inglês Instrumental","Aplicativos Informatizados"," Desenho Técnico","Tecnologia de Manufatura e Controle Dimensional I","Princípios de Eletricidade", "Tecnologia dos Materiais","Instalações Elétricas","Segurança Ambiental e do Trabalho"],
+            "Carga-horaria": 1600
+        }
+    ],
+    "professores": [
+        {"id": 1, "nome": "Molinari"},
+        {"id": 2, "nome": "Alícia"},
+        {"id": 3, "nome": "Rovilson"},
+        {"id": 4, "nome": "Cidade"}
+    ]
+}
